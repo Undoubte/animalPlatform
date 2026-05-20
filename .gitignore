@@ -1,0 +1,60 @@
+# 编译输出与临时文件
+/build
+/.gradle
+/app/build
+/captures
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# 本地属性文件（含有 SDK 路径等本地信息）
+/local.properties
+local.properties
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# 签名文件与密钥（绝对不要开源）
+*.jks
+*.keystore
+*.p12
+*.key
+keystore.properties
+
+# Gradle 缓存
+.gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE 配置文件（可整目录忽略，或仅保留需要共享的设置）
+/.idea
+# 如果希望共享代码风格和运行配置，可将上面一行替换为：
+# /.idea/*
+# !/.idea/codeStyles
+# !/.idea/runConfigurations
+
+# Android Studio 导航状态
+.navigation/
+
+# ProGuard/R8 输出
+/proguard
+
+# 日志文件
+*.log
+
+# 测试编译输出
+/test
+/androidTest
+
+# 临时模块文件（一般由 AS 生成，建议忽略）
+*.iml
+
+# 捕获的调试截图/视频
+/captures
+
+# Native 构建产物
+.externalNativeBuild
+.cxx

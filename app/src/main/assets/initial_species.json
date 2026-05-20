@@ -1,0 +1,60 @@
+[
+  {
+    "commonName": "狮子",
+    "scientificName": "Panthera leo",
+    "categoryId": 1,
+    "conservationLevel": "易危 (VU)",
+    "description": "被誉为‘万兽之王’，是唯一一种真正具有社会性的猫科动物，生活在被称为‘狮群’的群体中。雄性狮子拥有浓密的鬃毛，可以保护颈部并吸引雌性。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namutoni.jpg/640px-Lion_waiting_in_Namutoni.jpg"
+  },
+  {
+    "commonName": "非洲象",
+    "scientificName": "Loxodonta africana",
+    "categoryId": 1,
+    "conservationLevel": "濒危 (EN)",
+    "description": "地球上最大的陆地动物。以高智商、复杂的社交结构和用于交流、进食和补水的长鼻而闻名。它们每天可以消耗多达150公斤的植物。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/African_Elephant_Saba_Reserve_2015.jpg/640px-African_Elephant_Saba_Reserve_2015.jpg"
+  },
+  {
+    "commonName": "白头海雕",
+    "scientificName": "Haliaeetus leucocephalus",
+    "categoryId": 2,
+    "conservationLevel": "无危 (LC)",
+    "description": "美国的国鸟。成年鸟以其白色的头部和尾部与深褐色的身体形成鲜明对比。它们主要以鱼类为食，并喜欢在靠近水体的高大树木上筑巢。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/About_to_Launch.jpg/640px-About_to_Launch.jpg"
+  },
+  {
+    "commonName": "绿海龟",
+    "scientificName": "Chelonia mydas",
+    "categoryId": 3,
+    "conservationLevel": "濒危 (EN)",
+    "description": "最大的海龟之一，以其皮下脂肪呈绿色而得名。它们是长途迁徙者，常在进食场和产卵海滩之间旅行数千英里。成年后主要以海草和海藻为食。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chelonia_mydas_island.jpg/640px-Chelonia_mydas_island.jpg"
+  },
+  {
+    "commonName": "红眼树蛙",
+    "scientificName": "Agalychnis callidryas",
+    "categoryId": 4,
+    "conservationLevel": "无危 (LC)",
+    "description": "这种青蛙以其巨大的鲜红色眼睛、蓝色的侧面和橙色的脚趾而闻名。虽然颜色鲜艳，但它并没有毒，白天的颜色有助于它们躲避捕食者。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Red-eyed_Tree_Frog_%28Agalychnis_callidryas%29_7.jpg/640px-Red-eyed_Tree_Frog_%28Agalychnis_callidryas%29_7.jpg"
+  },
+  {
+    "commonName": "大白鲨",
+    "scientificName": "Carcharodon carcharias",
+    "categoryId": 5,
+    "conservationLevel": "易危 (VU)",
+    "description": "世界上已知的最大的掠食性鱼类。它具有流线型的身体，背部呈深灰色，腹部为白色。它是顶端掠食者，以鱼类、海豹和海狮为食。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/White_shark.jpg/640px-White_shark.jpg"
+  },
+  {
+    "commonName": "西方蜜蜂",
+    "scientificName": "Apis mellifera",
+    "categoryId": 6,
+    "conservationLevel": "无危 (LC)",
+    "description": "对全球农业传粉至关重要的社会性昆虫。它们生活在由一只蜂王、数千只工蜂和雄蜂组成的复杂群体中，是唯一产生人类食用食物（蜂蜜）的昆虫。",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/640px-Apis_mellifera_Western_honey_bee.jpg"
+  }
+]
+
+
